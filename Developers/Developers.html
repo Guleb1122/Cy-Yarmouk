@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فريق المطورين </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <div class="scroll-progress-wrap"><div class="scroll-progress" aria-hidden="true"></div></div>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo" aria-label="الرئيسية">
+                <img src="img/cyp.jpg" alt="شعار الموقع" class="logo-img" loading="lazy" width="40" height="40">
+                <span></span>
+            </a>
+            <div class="visitor-counter" aria-live="polite" title="عدد الزوار الحالي">🔴 <span class="visitor-number">0</span></div>
+            <ul class="nav-links">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#developers">المطورين</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <canvas id="pixi-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="typing-text"></h1>
+            <p>فريق من المطورين الموهوبين يقدمون حلولًا رقمية مبتكرة</p>
+            <a href="#developers" class="btn">تعرف على الفريق</a>
+        </div>
+        <div class="scroll-down">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">من نحن</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        نحن فريق من أربعة طلاب في تخصص الأمن السيبراني، جمعنا الشغف بالبرمجة والرغبة في التطوير.
+                        قمنا ببناء هذا الموقع بهدف عرض إمكانياتنا وما تعلمناه حتى الآن، وليكون خطوة أولى نحو مستقبل مليء
+                        بالإبداع والإنجازات.
+                        أنشأنا هذا المنتدى لنشارك تجربتنا المتواضعة، وسنواصل العمل والتطوير لإبراز أفكارنا ومهاراتنا
+                        للعالم.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="1">2</div>
+                        <div class="stat-text">مشروع مكتمل</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="1">0</div>
+                        <div class="stat-text">سنة خبرة</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="20">0</div>
+                        <div class="stat-text">عميل راضي</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developers Section -->
+    <section id="developers" class="section">
+        <div class="container">
+            <h2 class="section-title">فريق المطورين</h2>
+            <p class="section-subtitle">تعرف على العقول المبدعة وراء مشاريعنا الناجحة</p>
+
+            <!-- Developer Cards -->
+            <div class="developer-cards" role="list">
+                <button class="dev-card" data-dev="3" data-instagram="" data-telegram="https://t.me/roasi" role="listitem" aria-controls="dev-3-details" aria-expanded="false">
+                    <div class="card-front">
+                        <div class="dev-image">
+                            <img src="img/رواسي.jpg" alt="رواسي" loading="lazy">
+                        </div>
+                        <div class="dev-info">
+                            <h3 class="typing-name">رواسي</h3>
+                            <div class="dev-role">Backend Engineer</div>
+                            <div class="dev-skills">
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </button>
+
+                <button class="dev-card" data-dev="2" data-instagram="" data-telegram="https://t.me/tibx0" role="listitem" aria-controls="dev-2-details" aria-expanded="false">
+                    <div class="card-front">
+                        <div class="dev-image">
+                            <img src="img/صورتها.jpg" alt="طيبه" loading="lazy">
+                        </div>
+                        <div class="dev-info">
+                            <h3 class="typing-name">طيبه</h3>
+                            <div class="dev-role">Game & Tools</div>
+                            <div class="dev-skills">
+                                <span>Node.js</span>
+                                <span>Security</span>
+                            </div>
+                        </div>
+                    </div>
+                </button>
+
+                <button class="dev-card" data-dev="1" data-instagram="" data-telegram="https://t.me/ghaleb" role="listitem" aria-controls="dev-1-details" aria-expanded="false">
+                    <div class="card-front">
+                        <div class="dev-image">
+                            <img src="img/صورتي.jpg" alt="غالب" loading="lazy">
+                        </div>
+                        <div class="dev-info">
+                            <h3 class="typing-name">غالب</h3>
+                            <div class="dev-role">Frontend/UI</div>
+                            <div class="dev-skills">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>GSAP</span>
+                            </div>
+                        </div>
+                    </div>
+                </button>
+
+                <button class="dev-card" data-dev="4" data-instagram="" data-telegram="https://t.me/heider" role="listitem" aria-controls="dev-4-details" aria-expanded="false">
+                    <div class="card-front">
+                        <div class="dev-image">
+                            <img src="img/hader.jpg" alt="حيدر" loading="lazy">
+                        </div>
+                        <div class="dev-info">
+                            <h3 class="typing-name">حيدر</h3>
+                            <div class="dev-role">Full-stack</div>
+                            <div class="dev-skills">
+                                <span>Python</span>
+                                <span>Bash</span>
+                            </div>
+                        </div>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Details Sections -->
+    <section class="developer-details">
+        <!-- Developer 1 Details -->
+        <div class="dev-detail-section" id="dev-1-details">
+            <div class="container">
+                <div class="dev-detail-content">
+                    <div class="dev-detail-image">
+                        <img src="img/صورتي.jpg" alt="  غالب">
+                    </div>
+                    <div class="dev-detail-info">
+                        <h2>غالب</h2>
+                        <h3>مطور واجهات أمامية</h3>
+                        <div class="dev-experience">
+                            <div class="experience-bar" data-experience="90"></div>
+                            <span>خبرة في تطوير الواجهات الأمامية</span>
+                        </div>
+                        <p>المتعلم من الاخطاء لديه خبرة تزيد عن 1 سنوات في تطوير واجهات المستخدم باستخدام أحدث التقنيات
+                            مثل HTML وCSS وJavaScriptوGSAP.
+                            يتميز بقدرته على تحويل التصاميم المعقدة إلى واجهات مستخدم سلسة .</p>
+                        <div class="dev-skills">
+                            <h4>المهارات التقنية:</h4>
+                            <ul>
+                                <li><i class="fa-brands fa-html5 fa-bounce" style="color: #ff0000; font-size: 25px;"></i></li>
+                                <li><i class="fa-brands fa-css3-alt fa-bounce" style="color: #0070ba; font-size: 25px;"></i></li>
+                                <li><i class="fa-brands fa-js fa-bounce" style="color: #f7df1e; font-size: 25px;" ></i></li>
+                            </ul>
+                        </div>
+                        <div class="dev-social">
+                            <a href="https://t.me/Hachiman_2004" target="_blank" rel="noopener noreferrer" aria-label="Telegram غالب"><i class="fab fa-telegram"></i></a>
+                            <a href="https://github.com/Guleb1122" target="_blank" rel="noopener noreferrer" aria-label="github غالب"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Developer 2 Details -->
+        <div class="dev-detail-section" id="dev-2-details">
+            <div class="container">
+                <div class="dev-detail-content reverse">
+                    <div class="dev-detail-image">
+                        <img src="img/صورتها.jpg" alt="  طيبه ">
+                    </div>
+                    <div class="dev-detail-info">
+                        <h2>  طيبه</h2>
+                        <h3>  مسؤولة عن العاب </h3>
+                        <div class="dev-experience">
+                            <div class="experience-bar" data-experience="80"></div>
+                            <span>خبرة في امور مختلفه </span>
+                        </div>
+                        <p> طيبة متخصصة في امور مختلفه ومتنوعه باستخدام Node.js و security Tools. لديها خبرة في
+                            تصميم
+                            .</p>
+                        <div class="dev-skills">
+                            <h4>المهارات التقنية:</h4>
+                            <ul>
+                                <li>Memes</li>
+                                <li><i class="fa-solid fa-network-wired fa-bounce" style="color: #5c2d62;"></i> Networking Essentials</li>
+                                <li>Logiccal Analysis</li>
+                                <li><i class="fa-brands fa-creative-commons-zero fa-bounce"></i>Creative Vision</li>
+                            </ul>
+                        </div>
+                        <div class="dev-social">
+                            <a href="https://t.me/tibx0" target="_blank" rel="noopener noreferrer" aria-label="Telegram طيبه"><i class="fab fa-telegram"></i></a>
+                            <a href="https://github.com/tibex0" target="_blank" rel="noopener noreferrer" aria-label="github طيبة"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Developer 3 Details -->
+        <div class="dev-detail-section" id="dev-3-details">
+            <div class="container">
+                <div class="dev-detail-content">
+                    <div class="dev-detail-image">
+                        <img src="img/رواسي.jpg" alt=" رواسي">
+                    </div>
+                    <div class="dev-detail-info">
+                        <h2> رواسي</h2>
+                        <h3> </h3>
+                        <div class="dev-experience">
+                            <div class="experience-bar" data-experience="70"></div>
+                            <span>Backend في التطوير </span>
+                        </div>
+                        <p> رواسي يتمتع بخبرة واسعة في جميع جوانب تطوير الواجهات الخلفيه.مساول عن
+                            تكامل جميع مكونات النظام بسلاسة.</p>
+                        <div class="dev-skills">
+                            <h4>المهارات التقنية:</h4>
+                            <ul>
+                                <li><i class="fa-brands fa-node fa-bounce" style="color: #3C873A; font-size: 25px;"></i></li>
+                                <li>Express.js</li>
+                                <li>MongoDB</li>
+                                <li><i class="fa-brands fa-js fa-bounce" style="color: #FFD43B; font-size: 25px;"></i></li>
+                                <li><i class="fa-brands fa-python fa-bounce" style="color: #74C0FC; font-size: 25px;"></i></li>
+                            </ul>
+                        </div>
+                        <div class="dev-social">
+                            <a href="https://t.me/DXT8T" target="_blank" rel="noopener noreferrer" aria-label="Telegram رواسي"><i class="fab fa-telegram"></i></a>
+                            <a href="https://github.com/dxt8t" target="_blank" rel="noopener noreferrer" aria-label="github رواسي"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Developer 4 Details -->
+        <div class="dev-detail-section" id="dev-4-details">
+            <div class="container">
+                <div class="dev-detail-content reverse">
+                    <div class="dev-detail-image">
+                        <img src="img/hader.jpg" alt="حيدر">
+                    </div>
+                    <div class="dev-detail-info">
+                        <h2> حيدر</h2>
+                        <h3>مطور مختلف الجوانب</h3>
+                        <div class="dev-experience">
+                            <div class="experience-bar" data-experience="60"></div>
+                            <span>خبرة في تطوير </span>
+                        </div>
+                        <p>حيدر لديه خبرة في تطوير بعض الألعاب وحل بعض الاخطاء </p>
+                        <div class="dev-skills">
+                            <h4>المهارات التقنية:</h4>
+                            <ul>
+                                <li><i class="fa-brands fa-python fa-bounce" style="color: #74C0FC; font-size: 25px;"></i></li>
+                                <li><i class="fa-solid fa-terminal fa-bounce" style="color: #74C0FC;"></i></li>
+
+                            </ul>
+                        </div>
+                        <div class="dev-social">
+                            <a href="https://t.me/HaiderSFe" target="_blank" rel="noopener noreferrer" aria-label="Telegram حيدر"><i class="fab fa-telegram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+
+    <!-- Contact Section -->
+   
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo"><span>.</span></a>
+                    <p>نقدم حلولًا رقمية مبتكرة تلبي احتياجات عملك في العصر الرقمي.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#developers">المطورين</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li><a href="#">تطوير الويب</a></li>
+                        <li><a href="#">تصميم UI/UX</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; جميع الحقوق محفوظة. لكليه اليرموك الجامعه</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="script2.js"></script>
+</body>
+
+</html>

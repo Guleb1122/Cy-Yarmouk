@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="cyp.jpg" type="image/x-icon" rel="icon">
+    <title> منتدى الأمن السيبراني|كليه اليرموك</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        html {
+            scrollbar-color: #00c3ff #eaf1ff;
+            scrollbar-width: thin;
+            scroll-behavior: smooth;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mada:wght@200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <!-- brand: image + text (always visible) -->
+        <div class="brand">
+            <a href="https://al-yarmok.edu.iq/" class="brand-link">
+               <a href="https://al-yarmok.edu.iq/"><img src="img/cyp.jpg" alt="logo" class="brand-img"></a> 
+                <span class="brand-text">قسم هندسه الامن السيبراني</span>
+            </a>
+        </div>
+
+        <!-- hamburger button for small screens -->
+        <button id="hamburger" class="hamburger" aria-label="قائمة">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+
+        <!-- nav wrapper that will collapse into hamburger -->
+        <nav class="nav-wrapper">
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" id="nav-home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="#topics" id="nav-topics"><i class="fas fa-list-ul"></i> المواضيع</a></li>
+                    <li><a href="#about" id="nav-about"><i class="fas fa-info-circle"></i> عن المنتدى</a></li>
+                    <li><a href="#services" id="nav-contact"><i class="fas fa-users"></i> الكادر التدريسي</a></li>
+                    <li><a href="Developers/Developers.html" id="nav-dev"><i class="fas fa-user-friends"></i> المطورون</a></li>
+                    <li><a href="#ai" id="nav-ai"><i class="fas fa-robot"></i> AI</a></li>
+                    <li><a href="#About" id="About"><i class="fas fa-book-open"></i> من نحن</a></li>
+                </ul>
+            </nav>
+        </nav>
+
+        <link rel="icon" type="image/png" href="/favicon.png">
+        <button id="toggle-theme" class="theme-toggle-3d" title="تبديل الوضع" aria-label="تبديل الوضع">
+            <span class="toggle-inner">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </span>
+        </button>
+        <span id="lang-icon" class="lang-ar"></span>
+    </header>
+     <div class="all">
+    <section class="about-section" id="home">
+        <div class="about-content">
+            <div class="about-text">
+                <span class="badge"><i class="fas fa-shield-alt"></i>نبذه عن قسم الامن السيبراني </span>
+                <h1 id="typewriter"></h1>
+                <hr class="decor-line">
+                <p id="main-desc">
+                  <a href="https://al-yarmok.edu.iq/"><img src="img/cyp.jpg" class="imge-23" alt="صورة عن قسم الامن السيبراني"></a>
+                    أؤمن أن الأمن السيبراني هو فن قبل أن يكون علمًا.
+هو معركة مستمرة بين من يصنع التغير ومن لا يصنعه ، بين الفوضى والنظام.
+أختار أن أكون في صف التغير والنظام لأن العالم يحتاج إلى من يحرس المستقبل.
+                </p>
+                <p style="color: rgb(247, 100, 74);"> اضغط الزر لمعرفه المزيد.</p>
+                <a href="https://al-yarmok.edu.iq/" class="about-btn" id="about-btn" onclick="showText()">لمعرفه المزيد</a>
+                <a href="https://t.me/Cybyarmook_bot" class="about-btn" id="about-btn" onclick="showText()">رابط البوت في التلجرام </a>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="topics-section" id="topics">
+        <div class="topics-filter">
+            <button class="filter-btn active" data-filter="all" id="filter-all">الكل</button>
+            <button class="filter-btn" data-filter="مبتدئ" id="filter-beginner">مبتدئ</button>
+            <button class="filter-btn" data-filter="مهم" id="filter-important">مهم</button>
+            <button class="filter-btn" data-filter="نصائح" id="filter-tips">نصائح</button>
+            <button class="filter-btn" data-filter="توعية" id="filter-awareness">توعية</button>
+            <button class="filter-btn" data-filter="تطبيقات" id="filter-apps">تطبيقات</button>
+            <button class="filter-btn" data-filter="معلومة" id="filter-info">معلومة</button>
+
+        </div>
+        <p class="topics-desc" id="topics-desc">اكتشف أحدث المواضيع والنصائح في عالم الأمن السيبراني!</p>
+        <h2><i class="fas fa-list-ul"></i> المواضيع المميزة <span class="topics-count">(12 موضوع)</span></h2>
+        <div class="topics-list">
+            <div class="topic-card" data-category="مبتدئ">
+                <span class="topic-badge" title="مبتدئ">مبتدئ</span>
+               <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/10/%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%AF%D9%8A%D8%B3%D9%83%D9%88%D8%B1%D8%AF-%D8%A7%D8%AB%D8%B1-%D8%B9%D9%84%D9%89-70-%D8%A7%D9%84%D9%81-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D9%82%D9%84"> 
+                <img src="img/Data-deckord.webp" alt="موضوع 1"  width="200px" height="200px" style="border-radius: 20px; overflow: hidden;" ></a>
+                <h3><i class="fas fa-lock"></i>هجمه الكترونيه كبيره</h3>
+                <p>ختراق بيانات "ديسكورد" يؤثر على 70 ألف مستخدم على الأقل</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="مهم">
+                <span class="topic-badge" title="مهم">مهم</span>
+               <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/08/%D8%AB%D8%BA%D8%B1%D8%A9-%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%B1%D9%83-unity-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%85%D8%A7%D9%85-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA-%D8%AE%D8%A8%D9%8A%D8%AB%D8%A9-%D8%B9%D9%84%D9%89-%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2-%D9%88%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-"> 
+                <img src="img/Hake-Unnity.webp" alt="موضوع 2" width="200px" height="200px" style="border-radius: 20px; overflow: hidden;"></a>
+                <h3><i class="fas fa-bug"></i> الهجمه على محرك العاب مشهور</h3>
+                <p>ثغرة عالية في محرك "Unity" تكشف الطريق أمام تنفيذ برمجيات خبيثة على ويندوز وأندرويد</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 60%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="نصائح">
+                <span class="topic-badge" title="نصائح">نصائح</span>
+            <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/09/%D8%BA%D9%88%D8%BA%D9%84-%D8%AA%D8%B1%D9%81%D8%B6-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%AB%D8%BA%D8%B1%D8%A9-%D8%A7%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AC%D9%8A%D9%85%D9%8A%D9%86%D9%8A-%D9%82%D8%AF-%D8%AA%D9%83%D8%B4%D9%81-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%B3%D8%A9">
+                <img src="img/Google-Hake.webp" alt="موضوع 3" width="200px" height="200px" style="border-radius: 20px; overflow: hidden;"></a>
+                <h3><i class="fas fa-key"></i> كوكل تتعرض لهجمه وترفض ايقاف الثغره</h3>
+                <p>"غوغل" ترفض إصلاح ثغرة أمنية في جيميني قد تكشف بيانات المستخدمين الحساسة"</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="توعية">
+                <span class="topic-badge" title="توعية">توعية</span>
+              <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/08/%D8%AB%D8%BA%D8%B1%D8%A9-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A%D8%A9-%D9%83%D8%B4%D9%81%D8%AA-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%85%D9%86-%D8%AF%D8%A7%D9%81%D8%B9%D9%8A-%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8">
+                <img src="img/Inda-hake.webp" alt="موضوع 4" width="200px" height="200px" style="border-radius: 20px; overflow: hidden;"></a>
+                <h3><i class="fas fa-user-shield"></i> كيف تحمي خصوصيتك على الإنترنت</h3>
+                <p>ثغرة خطيرة في بوابة الضرائب الهندية كشفت بيانات الملايين من دافعي الضرائب</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 70%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="تطبيقات">
+                <span class="topic-badge" title="تطبيقات">تطبيقات</span>
+               <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/07/%D8%B9%D9%88%D8%AF%D8%A9-xworm-60-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A9-%D8%AE%D8%A8%D9%8A%D8%AB%D8%A9-%D8%AA%D8%A7%D8%AA%D9%8A-%D8%A8%D8%A7%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%82%D9%88%D9%89-%D9%85%D9%86-%D8%A7%D9%8A-%D9%88%D9%82%D8%AA-%D9%85%D8%B6%D9%89"><img src="img/XVVOnm.webp" alt="موضوع 5" width="200px" height="200px"></a>
+                <h3><i class="fas fa-mobile-alt"></i>عودة فيروس XWorm</h3>
+                <p>عودة XWorm 6.0.. برمجية خبيثة تأتي بإصدار أقوى من أي وقت مضى</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="معلومة">
+                <span class="topic-badge" title="معلومة">معلومة</span>
+                <a href="https://onlinedegrees.sandiego.edu/cyber-security-statistics/"><img src="img/RENO-Fel.webp" alt="موضوع 6" width="200px" height="200px" style="border-radius: 20px; overflow: hidden;"></a>
+                <h3><i class="fas fa-lightbulb"></i> حقائق سريعة عن الأمن السيبراني</h3>
+                <p>اكتشف معلومات وحقائق قد تدهشك حول عالم الأمن السيبراني وأهميته في حياتنا اليومية.</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 50%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="مبتدئ">
+                <span class="topic-badge" title="مبتدئ">مبتدئ</span>
+                <a href="https://www.cyberani.org/ar/blog/starting-in-cybersecurity-guide"><img src="img/Goole-dead.webp" alt="موضوع 7" width="200px" height="200px" style="border-radius: 20px; overflow: hidden;"></a>
+                <h3><i class="fas fa-user-graduate"></i>   مكافآت لمكتشفي ثغرات الذكاء الاصطناعي</h3>
+                <p>"غوغل" تطلق برنامج مكافآت لمكتشفي ثغرات الذكاء الاصطناعي يصل إلى 30 ألف دولار</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 75%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="مهم">
+                <span class="topic-badge" title="مهم">مهم</span>
+                <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/07/%D8%B1%D9%8A%D8%AF-%D9%87%D8%A7%D8%AA-%D8%AA%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9"><img src="img/RED-hat.webp" alt="موضوع 8" width="200px" height="200px" style="border-radius: 20px; overflow: hidden;"></a>
+                <h3><i class="fas fa-exclamation-triangle"></i>اول لي ريدهات</h3>
+                <p>"ريد هات" تتعرض لعملية اختراق بيانات خطيرة"</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 65%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="نصائح">
+                <span class="topic-badge" title="نصائح">نصائح</span>
+                <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/06/%D8%B1%D9%8A%D9%86%D9%88-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%B9%D9%85%D9%84%D8%A7%D8%A6%D9%87%D8%A7-%D9%81%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A"><img src="img/RENO-Fel.webp" alt="موضوع 9" width="200px" height="200px"></a>
+                <h3><i class="fas fa-shield-alt"></i>   هل ان رينو آمنة؟</h3>
+                <p>"رينو" تحذر عملاءها في بريطانيا بسبب هجوم إلكتروني</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="توعية">
+                <span class="topic-badge" title="توعية">توعية</span>
+                <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/09/29/%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%85%D8%AA%D9%82%D8%AF%D9%85%D8%A9-%D8%AA%D8%B1%D8%A8%D8%B7-plugx-%D9%88bookworm-%D8%A8%D9%85%D9%88%D8%AC%D8%A9-%D8%AA%D8%AC%D8%B3%D8%B3-%D8%B6%D8%AF-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%AF%D9%88%D9%84-%D8%A7%D8%B3%D9%8A%D9%88%D9%8A%D8%A9"><img src="img/PlugX.webp" width="200px" height="200px"></a>
+                <h3><i class="fas fa-eye"></i> مخاطر مشاركة المعلومات الشخصية</h3>
+                <p>هجمات متقدمة تربط PlugX وBookworm بموجة تجسس ضد شركات الاتصالات ودول آسيوية</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 55%;"></div>
+                </div>
+            </div>
+            <div class="topic-card" data-category="تطبيقات">
+                <span class="topic-badge" title="تطبيقات">تطبيقات</span>
+              <a href="https://www.alarabiya.net/technology/cybersecurity-privacy/2025/10/02/%D9%82%D8%B1%D8%A7%D8%B5%D9%86%D8%A9-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%81%D8%AF%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86%D9%88%D9%86-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AA%D8%A7%D8%A8%D8%B9-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%88%D8%B1%D8%A7%D9%83%D9%84"><img src="img/WORKL-hak.webp" alt="موضوع 11" width="200px" height="200px style="border-radius: 20px; overflow: hidden;></a>
+                <h3><i class="fas fa-desktop"></i> برامج حماية الحاسوب</h3>
+                <p>قراصنة برامج الفدية يخترقون تطبيقاً تابعاً لشركة أوراكل</p>
+                <!-- مثال داخل بطاقة -->
+                <div class="topic-progress">
+                    <div class="progress-bar" style="width: 60%;"></div>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="topics-more-btn" id="topics-more-btn"><i class="fas fa-arrow-left"></i> عرض جميع المواضيع</a>
+        <div class="topics-wave">
+            <svg viewBox="0 0 500 60" preserveAspectRatio="none">
+                <path class="wave1" d="M0,30 Q250,80 500,30 L500,60 L0,60 Z" fill="url(#waveGradient)" />
+                <path class="wave2" d="M0,40 Q250,60 500,40 L500,60 L0,60 Z" fill="#eaf1ff" opacity="0.7"/>
+                <defs>
+                    <linearGradient id="waveGradient" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#00c3ff"/>
+                        <stop offset="100%" stop-color="#0043fa"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div>
+    </section>
+    <section class="about-forum-section" id="about">
+    <div class="about-forum-content">
+        <div class="about-forum-text">
+            <h2 id="about-title"><i class="fas fa-users"></i> عن المنتدى</h2>
+            <p id="about-desc">
+                منتدى الأمن السيبراني هو مساحة تفاعلية تهدف إلى نشر الوعي والمعرفة حول حماية المعلومات والشبكات. يجمع المنتدى بين الخبراء والهواة لتبادل الخبرات، طرح الأسئلة، ومناقشة أحدث التطورات في عالم الأمن الرقمي.
+            </p>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> نقاشات مفتوحة حول أحدث التهديدات والحلول.</li>
+                <li><i class="fas fa-check-circle"></i> دروس وورش عمل تعليمية لجميع المستويات.</li>
+                <li><i class="fas fa-check-circle"></i> مجتمع داعم ومتعاون يرحب بالجميع.</li>
+            </ul>
+            <!-- الإحصائيات -->
+            <div class="forum-stats">
+                <div>
+                    <i class="fas fa-users"></i>
+                    <span>1500+</span>
+                    <p>عضو نشط</p>
+                </div>
+                <div>
+                    <i class="fas fa-comments"></i>
+                    <span>320</span>
+                    <p>موضوع</p>
+                </div>
+                <div>
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>45</span>
+                    <p>دورة وورشة</p>
+                </div>
+            </div>
+            <!-- الاقتباس -->
+            <blockquote class="forum-quote">
+                <i class="fas fa-quote-right"></i>
+                <span>معًا نبني مجتمعًا رقميًا أكثر أمانًا ووعيًا.</span>
+            </blockquote>
+        </div>
+        <div class="about-forum-image">
+        </div>
+    </div>
+</section>
+<!-- قسم الدكاتره -->
+    <section class="games-section" id="services">
+     
+        <h2></i> الكادرالتدريسي</h2>
+        <div class="games-list">
+            
+            <div class="game-card">
+                <span class="game-badge">رئيس القسم</span>
+                <img src="img/pngtree-user-profile-avatar-icon-vector-png-image_14644410.png" alt="Password Challenge Game">
+                <h3> حيدر مكي حميد</h3>
+            </div>
+            
+            <div class="game-card">
+                <span class="game-badge"> مدرس مساعد</span>
+                <img src="img/pngtree-user-profile-avatar-icon-vector-png-image_14644410.png" alt="">
+                <h3>علي هزبر حسين</h3>
+                
+                
+            </div>
+            
+            <div class="game-card">
+                <span class="game-badge"> مدرس مساعد</span>
+                <img src="img/pngtree-user-profile-avatar-icon-vector-png-image_14644410.png" alt="monstar">
+                <h3>ولاء</h3>
+            </div>
+            <div class="game-card">
+                <span class="game-badge">مدرس مساعد </span>
+                <img src="img/دكتورات.jpg" alt="monstar">
+                <h3> ياسمين غضبان عبد </h3>
+                
+            </div>
+
+            <div class="game-card">
+                <span class="game-badge"> مدرس مساعد</span>
+                <img src="img/pngtree-user-profile-avatar-icon-vector-png-image_14644410.png" alt="">
+                <h3> علي عباس محمد</h3>
+                
+            </div>
+
+            <div class="game-card">
+                <span class="game-badge"> مدرس مساعد</span>
+                <img src="img/دكتورات.jpg" alt="monstar">
+                <h3> الاء بشير عبيد</h3>
+               
+            </div>
+            <div class="game-card">
+                <span class="game-badge">دكتور</span>
+                <img src="img/pngtree-user-profile-avatar-icon-vector-png-image_14644410.png" alt="monstar">
+                <h3> اركان محمود سلمان</h3>
+                
+            </div>
+             <div class="game-card">
+                <span class="game-badge">دكتور</span>
+                <img src="img/pngtree-user-profile-avatar-icon-vector-png-image_14644410.png" alt="monstar">
+                <h3> مصطفى عماد </h3>
+                
+            </div>
+        </div>
+        <a href="https://al-yarmok.edu.iq/about/staff/" class="topics-more-btn" id="topics-more-btn"><i class="fas fa-arrow-left"></i> عرض جميع المواضيع</a>
+    </section>
+
+    <!-- قسم الذكاء الاصطناعي -->
+<section class="ai-section" id="ai">
+    <div class="ai-container">
+        <h2><i class="fas fa-robot"></i> قريبا|الذكاء الاصطناعي</h2>
+        <p class="ai-desc">اكتشف قوة الذكاء الاصطناعي في الأمن السيبراني، وتعرف على أحدث الأدوات والتقنيات الذكية التي تساعد في الحماية والكشف عن التهديدات الرقمية.</p>
+        <div class="ai-features">
+            <div class="ai-feature">
+                <i class="fas fa-brain"></i>
+                <h3>تحليل التهديدات</h3>
+                <p>استخدام الذكاء الاصطناعي لتحليل البيانات واكتشاف الهجمات السيبرانية بسرعة ودقة.</p>
+            </div>
+            <div class="ai-feature">
+                <i class="fas fa-shield-virus"></i>
+                <h3>الحماية الذكية</h3>
+                <p>أنظمة حماية متطورة تتعلم باستمرار وتتكيف مع التهديدات الجديدة.</p>
+            </div>
+            <div class="ai-feature">
+                <i class="fas fa-robot"></i>
+                <h3>مساعد افتراضي</h3>
+                <p>تجربة تفاعلية مع روبوتات الدردشة الذكية للإجابة على استفساراتك حول الأمن السيبراني.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer id="About" class="university-footer">
+    <div class="footer-content-wrapper">
+
+        <div class="footer-column contact-info">
+            <h4>العنوان</h4>
+            <p>ديالى - بعقوبة - قرب مستشفى الرحمة</p>
+
+            <h4>أرقام الهواتف</h4>
+            <p>07737497053 / 07901843429</p>
+
+            <h4>البريد الالكتروني</h4>
+            <p>info@al-yarmouk.edu.iq</p>
+
+            <h4>كلية اليرموك على مواقع التواصل الاجتماعي</h4>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/y.u.c.iq/" style="color: #ea1026;"><i class="fa-brands fa-instagram" style="color: #ea1026;"></i> Instagram</a>
+                <a href="https://www.facebook.com/y.u.c.iq/" style="color: #012fd7;"><i class="fa-brands fa-facebook" style="color: #012fd7;"></i> Facebook</a>
+                <a href="https://t.me/Cybyarmook_bot"><i class="fa-brands fa-telegram" style="color: #012fd7;"></i> Telegram</a>
+                <a href="#" style="color: #43fd14;"><i class="fa-brands fa-whatsapp" style="color: #43fd14;"></i> WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="footer-column important-links">
+            <h4>مواقع مهمة</h4>
+            <ul>
+                <li><a href="#">وزارة التعليم العالي والبحث العلمي</a></li>
+                <li><a href="#">دائرة البعثات والعلاقات الثقافية</a></li>
+                <li><a href="#">دائرة التعليم الجامعي الأهلي</a></li>
+                <li><a href="#">دائرة الدراسات والتخطيط والمتابعة</a></li>
+                <li><a href="#">مواقع ذات صلة</a></li>
+            </ul>
+        </div>
+        <div class="footer-column logo-description">
+           
+            <p class="arabic-text">
+                وَمَا يَنتَفِعُ النَّاسُ فَيَمْكُثُ فِي الْأَرْضِ
+            </p> <div class="logo-area">
+                <img src="img/cyp.jpg" alt="شعار الامن السيبراني في كليه اليرموك">
+            </div>
+            <!-- responsive footer video (interactive on all devices) -->
+            
+            <p class="arabic-text-small">
+                ربِّ زدني علماً
+            </p>
+            <p class="college-description">
+                كلية اليرموك الجامعة وهي واحدة من أعرق الكليات الأهلية في العراق والتي تأسست عام 1996.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Popup modal (image + text + button) -->
+    <div id="botModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="botModalTitle">
+        <div class="modal-overlay" data-close="true"></div>
+        <div class="modal-panel" role="document">
+            <button class="modal-close" id="modalClose" aria-label="إغلاق">&times;</button>
+            <div class="modal-content">
+                <img src="img/cyp.jpg" alt="صورة البوت" class="modal-image">
+                <h3 id="botModalTitle">مرحبا بك في بوت قسّم</h3>
+                <p class="modal-text">انقر الزر أدناه للانتقال إلى البوت والحصول على المزيد من المعلومات.</p>
+                <div class="modal-actions">
++                    <a href="https://t.me/Cybyarmook_bot" target="_blank" rel="noopener noreferrer" class="modal-btn" id="goBotBtn">الانتقال للبوت</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-bottom-links">
+
+        <p class="copyright">
+            جميع الحقوق محفوظة لكلية اليرموك الجامعة © 2025
+        </p>
+    </div>
+</footer>
+    <script>
+    (function() {
+        // current year (guarded)
+        const currentYearEl = document.getElementById('current-year');
+        if (currentYearEl) currentYearEl.textContent = new Date().getFullYear();
+
+        // زر الفلاتر للمواضيع
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const filter = this.getAttribute('data-filter');
+                document.querySelectorAll('.topic-card').forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = '';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // hamburger & nav menu (guarded)
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        if (hamburger && navMenu) {
+            // accessibility
+            hamburger.setAttribute('aria-expanded', 'false');
+
+            const openNav = () => { navMenu.classList.add('open'); hamburger.setAttribute('aria-expanded', 'true'); };
+            const closeNav = () => { navMenu.classList.remove('open'); hamburger.setAttribute('aria-expanded', 'false'); };
+
+            hamburger.addEventListener('click', function(e) {
+                e.stopPropagation();
+                navMenu.classList.toggle('open');
+                const expanded = navMenu.classList.contains('open');
+                hamburger.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+            });
+
+            // إغلاق القائمة عند الضغط خارجها أو على رابط
+            document.addEventListener('click', function(e) {
+                if (
+                    navMenu.classList.contains('open') &&
+                    !navMenu.contains(e.target) &&
+                    !hamburger.contains(e.target)
+                ) {
+                    closeNav();
+                }
+            });
+
+            // close when pressing Escape
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' || e.key === 'Esc') {
+                    if (navMenu.classList.contains('open')) closeNav();
+                }
+            });
+
+            document.querySelectorAll('.nav-menu a').forEach(link => {
+                link.addEventListener('click', () => closeNav());
+            });
+        }
+
+        // الوضع الليلي والنهاري تلقائي وزر التبديل (guarded)
+        const toggleBtn = document.getElementById('toggle-theme');
+        const toggleInner = toggleBtn ? toggleBtn.querySelector('.toggle-inner') : null;
+
+        function setTheme(mode) {
+            if(mode === 'dark') {
+                document.body.classList.add('dark-mode');
+                if (toggleInner) toggleInner.style.transform = 'rotateY(180deg)';
+            } else {
+                document.body.classList.remove('dark-mode');
+                if (toggleInner) toggleInner.style.transform = 'rotateY(0deg)';
+            }
+        }
+
+        (function() {
+            if(localStorage.getItem('theme')) {
+                setTheme(localStorage.getItem('theme'));
+            } else {
+                const hour = new Date().getHours();
+                if(hour >= 19 || hour < 7) {
+                    setTheme('dark');
+                } else {
+                    setTheme('light');
+                }
+            }
+        })();
+
+        if (toggleBtn) {
+            toggleBtn.onclick = function() {
+                const isDark = document.body.classList.toggle('dark-mode');
+                if (toggleInner) toggleInner.style.transform = isDark ? 'rotateY(180deg)' : 'rotateY(0deg)';
+                localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            };
+        }
+    })();
+</script>
+    <!-- زر العودة للأعلى -->
+    <button id="backToTop" title="العودة للأعلى"><i class="fas fa-arrow-up"></i></button>
+    <!-- أضف في نهاية الـ body -->
+<script>
+// عرض المودال عند تحميل الصفحة (guarded)
+window.addEventListener('load', function() {
+    const welcomeModal = document.getElementById('welcomeModal');
+    if (welcomeModal) welcomeModal.style.display = 'block';
+});
+
+// إغلاق المودال عند الضغط على زر الإغلاق (guarded)
+const closeModalBtn = document.getElementById('closeModal');
+if (closeModalBtn) {
+    closeModalBtn.addEventListener('click', function() {
+        const welcomeModal = document.getElementById('welcomeModal');
+        if (welcomeModal) welcomeModal.style.display = 'none';
+    });
+}
+
+// إغلاق المودال عند النقر خارج المحتوى (guarded)
+window.addEventListener('click', function(event) {
+    const modal = document.getElementById('welcomeModal');
+    if (modal && event.target === modal) {
+        modal.style.display = "none";
+    }
+});
+</script>
+<!-- قسم تواصل معنا -->
+</div>
+</section>
+<script>
+const translations = {
+    ar: {
+        nav: {
+            home: "الرئيسية",
+            topics: "المواضيع",
+            about: "عن المنتدى",
+            games: "العاب",
+            contact: "تواصل معنا",
+            dev: "مطورون"
+        },
+        about: {
+            title: "عن المنتدى",
+            desc: "منتدى الأمن السيبراني هو مساحة تفاعلية تهدف إلى نشر الوعي والمعرفة حول حماية المعلومات والشبكات. يجمع المنتدى بين الخبراء والهواة لتبادل الخبرات، طرح الأسئلة، ومناقشة أحدث التطورات في عالم الأمن الرقمي.",
+            badge: "قسم الأمن السيبراني"
+        },
+        mainDesc: "يهدف هذا القسم إلى تعزيز الوعي والمعرفة في مجال الأمن السيبراني، وتقديم أحدث المعلومات حول حماية المعلومات والشبكات من المخاطر الرقمية. ستجد هنا مواضيع تعليمية، نصائح، وأخبار متجددة تساعدك على فهم عالم الأمن السيبراني بشكل أفضل.",
+        aboutBtn: "تعرف أكثر",
+        filters: {
+            all: "الكل",
+            beginner: "مبتدئ",
+            important: "مهم",
+            tips: "نصائح",
+            awareness: "توعية",
+            apps: "تطبيقات",
+            info: "معلومة"
+        },
+        topicsDesc: "اكتشف أحدث المواضيع والنصائح في عالم الأمن السيبراني!",
+        topicsMoreBtn: "عرض جميع المواضيع",
+        topicsTitle: "المواضيع المميزة",
+        topicsCount: "(12 موضوع)",
+        topicCards: [
+            {
+                badge: "مبتدئ",
+                title: "أساسيات الأمن السيبراني",
+                desc: "تعرف على المبادئ الأساسية لحماية نفسك ومعلوماتك في العالم الرقمي."
+            },
+            {
+                badge: "مهم",
+                title: "الهجمات الشائعة وطرق الوقاية",
+                desc: "اكتشف أشهر أنواع الهجمات الإلكترونية وكيفية التصدي لها بفعالية."
+            },
+            {
+                badge: "نصائح",
+                title: "نصائح لحماية حساباتك",
+                desc: "أفضل الممارسات لإنشاء كلمات مرور قوية وتأمين حساباتك الشخصية."
+            },
+            {
+                badge: "توعية",
+                title: "كيف تحمي خصوصيتك على الإنترنت",
+                desc: "تعلم خطوات بسيطة وفعالة للحفاظ على خصوصيتك أثناء تصفح الإنترنت واستخدام التطبيقات."
+            },
+            {
+                badge: "تطبيقات",
+                title: "أفضل تطبيقات الحماية للجوال",
+                desc: "استكشف أهم التطبيقات التي تساعدك في حماية هاتفك الذكي من الفيروسات والاختراقات."
+            },
+            {
+                badge: "معلومة",
+                title: "حقائق سريعة عن الأمن السيبراني",
+                desc: "اكتشف معلومات وحقائق قد تدهشك حول عالم الأمن السيبراني وأهميته في حياتنا اليومية."
+            },
+            {
+                badge: "مبتدئ",
+                title: "دليلك للبدء في الأمن السيبراني",
+                desc: "خطوات عملية للمبتدئين لدخول عالم الأمن السيبراني بثقة."
+            },
+            {
+                badge: "مهم",
+                title: "أشهر الثغرات الأمنية",
+                desc: "تعرف على الثغرات التي يستغلها المخترقون وكيفية تجنبها."
+            },
+            {
+                badge: "نصائح",
+                title: "نصائح لتصفح آمن",
+                desc: "طرق بسيطة وفعالة لتصفح الإنترنت بأمان وحماية بياناتك."
+            },
+            {
+                badge: "توعية",
+                title: "مخاطر مشاركة المعلومات الشخصية",
+                desc: "لماذا يجب أن تكون حذرًا عند مشاركة بياناتك على الإنترنت؟"
+            },
+            {
+                badge: "تطبيقات",
+                title: "برامج حماية الحاسوب",
+                desc: "أفضل البرامج التي تساعدك في حماية جهازك من الفيروسات والاختراقات."
+            },
+            {
+                badge: "معلومة",
+                title: "ماذا تعرف عن التصيد الإلكتروني؟",
+                desc: "معلومات مهمة حول هجمات التصيد وكيفية اكتشافها وتجنبها."
+            }
+        ],
+        aboutForum: {
+            stats: ["عضو نشط", "موضوع", "دورة وورشة"],
+            list: [
+                "نقاشات مفتوحة حول أحدث التهديدات والحلول.",
+                "دروس وورش عمل تعليمية لجميع المستويات.",
+                "مجتمع داعم ومتعاون يرحب بالجميع."
+            ],
+            quote: "معًا نبني مجتمعًا رقميًا أكثر أمانًا ووعيًا."
+        },
+        games: {
+            title: "ألعاب الأمن السيبراني",
+            desc: "اختبر معلوماتك وطور مهاراتك في الأمن السيبراني من خلال ألعاب تعليمية ممتعة!",
+            moreBtn: "عرض جميع الألعاب",
+            cards: [
+                {
+                    badge: "جديد",
+                    title: "تحدي كلمات المرور",
+                    desc: "هل يمكنك اكتشاف كلمة المرور الأقوى؟ جرب مهاراتك في إنشاء كلمات مرور آمنة.",
+                    btn: "ابدأ اللعب"
+                },
+                {
+                    badge: "جديد",
+                    title: "صائد الفيروسات",
+                    desc: "اختبر سرعتك في اكتشاف الفيروسات والبرمجيات الخبيثة قبل أن تنتشر!",
+                    btn: "ابدأ اللعب"
+                },
+                {
+                    badge: "جديد",
+                    title: "حماية الشبكة",
+                    desc: "قم ببناء جدار حماية قوي وصد الهجمات الإلكترونية في لعبة استراتيجية ممتعة.",
+                    btn: "ابدأ اللعب"
+                }
+            ],
+            plays: ["لاعب", "لاعب", "لاعب"]
+        },
+       
+    },
+    en: {
+        nav: {
+            home: "Home",
+            topics: "Topics",
+            about: "About",
+            games: "Games",
+            contact: "Contact Us",
+            dev: "Developers"
+        },
+        about: {
+            title: "About the Forum",
+            desc: "The Cybersecurity Forum is an interactive space aimed at spreading awareness and knowledge about information and network protection. The forum brings together experts and enthusiasts to exchange experiences, ask questions, and discuss the latest developments in the digital security world.",
+            badge: "Cybersecurity Section"
+        },
+        mainDesc: "This section aims to enhance awareness and knowledge in cybersecurity, providing the latest information on protecting data and networks from digital threats. Here you will find educational topics, tips, and news to help you better understand the world of cybersecurity.",
+        aboutBtn: "Learn More",
+        filters: {
+            all: "All",
+            beginner: "Beginner",
+            important: "Important",
+            tips: "Tips",
+            awareness: "Awareness",
+            apps: "Apps",
+            info: "Info"
+        },
+        topicsDesc: "Discover the latest topics and tips in the world of cybersecurity!",
+        topicsMoreBtn: "View All Topics",
+        topicsTitle: "Featured Topics",
+        topicsCount: "(12 Topics)",
+        topicCards: [
+            {
+                badge: "Beginner",
+                title: "Cybersecurity Basics",
+                desc: "Learn the basic principles to protect yourself and your data in the digital world."
+            },
+            {
+                badge: "Important",
+                title: "Common Attacks & Prevention",
+                desc: "Discover the most common cyber attacks and how to effectively defend against them."
+            },
+            {
+                badge: "Tips",
+                title: "Tips to Protect Your Accounts",
+                desc: "Best practices for creating strong passwords and securing your personal accounts."
+            },
+            {
+                badge: "Awareness",
+                title: "How to Protect Your Privacy Online",
+                desc: "Learn simple and effective steps to maintain your privacy while browsing and using apps."
+            },
+            {
+                badge: "Apps",
+                title: "Best Mobile Security Apps",
+                desc: "Explore top apps to help protect your smartphone from viruses and hacks."
+            },
+            {
+                badge: "Info",
+                title: "Quick Facts About Cybersecurity",
+                desc: "Discover surprising facts about cybersecurity and its importance in our daily lives."
+            },
+            {
+                badge: "Beginner",
+                title: "Your Guide to Start in Cybersecurity",
+                desc: "Practical steps for beginners to confidently enter the world of cybersecurity."
+            },
+            {
+                badge: "Important",
+                title: "Most Famous Security Vulnerabilities",
+                desc: "Learn about vulnerabilities exploited by hackers and how to avoid them."
+            },
+            {
+                badge: "Tips",
+                title: "Tips for Safe Browsing",
+                desc: "Simple and effective ways to browse the internet safely and protect your data."
+            },
+            {
+                badge: "Awareness",
+                title: "Risks of Sharing Personal Information",
+                desc: "Why should you be careful when sharing your data online?"
+            },
+            {
+                badge: "Apps",
+                title: "PC Security Programs",
+                desc: "The best programs to help protect your computer from viruses and hacks."
+            },
+            {
+                badge: "Info",
+                title: "What Do You Know About Phishing?",
+                desc: "Important information about phishing attacks and how to detect and avoid them."
+            }
+        ],
+        aboutForum: {
+            stats: ["Active Members", "Topics", "Courses & Workshops"],
+            list: [
+                "Open discussions on the latest threats and solutions.",
+                "Lessons and workshops for all levels.",
+                "A supportive and collaborative community for everyone."
+            ],
+            quote: "Together we build a safer and more aware digital community."
+        },
+        games: {
+            title: "Cybersecurity Games",
+            desc: "Test your knowledge and improve your cybersecurity skills with fun educational games!",
+            moreBtn: "View All Games",
+            cards: [
+                {
+                    badge: "New",
+                    title: "Password Challenge",
+                    desc: "Can you find the strongest password? Test your skills in creating secure passwords.",
+                    btn: "Play Now"
+                },
+                {
+                    badge: "New",
+                    title: "Virus Hunter",
+                    desc: "Test your speed in detecting viruses and malware before they spread!",
+                    btn: "Play Now"
+                },
+                {
+                    badge: "New",
+                    title: "Network Defense",
+                    desc: "Build a strong firewall and stop cyber attacks in a fun strategy game.",
+                    btn: "Play Now"
+                }
+            ],
+            plays: ["Players", "Players", "Players"]
+        },
+        contact: {
+            title: "Contact Us",
+            desc: "For any inquiry or suggestion, you can contact us via the form or social media.",
+            name: "Name",
+            email: "Email",
+            message: "Your Message",
+            send: "Send"
+        }
+    }
+};
+
+const langSwitcher = document.getElementById('langSwitcher');
+const langIcon = document.getElementById('lang-icon') || document.getElementById('langIcon');
+if (langSwitcher) {
+    langSwitcher.addEventListener('change', function() {
+        const lang = this.value;
+    // الهيدر
+        const setIf = (id, htmlOrText, isHtml = true) => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            if (isHtml) el.innerHTML = htmlOrText; else el.textContent = htmlOrText;
+        };
+        setIf('nav-home', `<i class="fas fa-home"></i> ${translations[lang].nav.home}`);
+        setIf('nav-topics', `<i class="fas fa-list-ul"></i> ${translations[lang].nav.topics}`);
+        setIf('nav-about', `<i class="fas fa-users"></i> ${translations[lang].nav.about}`);
+        setIf('nav-games', `<i class="fas fa-gamepad"></i> ${translations[lang].nav.games}`);
+        setIf('nav-contact', `<i class="fas fa-envelope"></i> ${translations[lang].nav.contact}`);
+        setIf('nav-dev', `<i class="fas fa-user-friends"></i> ${translations[lang].nav.dev}`);
+    // عن المنتدى
+        setIf('about-title', `<i class="fas fa-users"></i> ${translations[lang].about.title}`);
+        setIf('about-desc', translations[lang].about.desc, false);
+        const badge = document.querySelector('.badge'); if (badge) badge.innerHTML = `<i class="fas fa-shield-alt"></i> ${translations[lang].about.badge}`;
+    // وصف القسم الرئيسي
+        setIf('main-desc', translations[lang].mainDesc, false);
+        setIf('about-btn', translations[lang].aboutBtn, false);
+    // الفلاتر
+        setIf('filter-all', translations[lang].filters.all, false);
+        setIf('filter-beginner', translations[lang].filters.beginner, false);
+        setIf('filter-important', translations[lang].filters.important, false);
+        setIf('filter-tips', translations[lang].filters.tips, false);
+        setIf('filter-awareness', translations[lang].filters.awareness, false);
+        setIf('filter-apps', translations[lang].filters.apps, false);
+        setIf('filter-info', translations[lang].filters.info, false);
+    // قسم المواضيع
+        setIf('topics-desc', translations[lang].topicsDesc, false);
+        const topicsH2 = document.querySelector('.topics-section h2');
+        if (topicsH2) topicsH2.innerHTML = `<i class="fas fa-list-ul"></i> ${translations[lang].topicsTitle} <span class="topics-count">${translations[lang].topicsCount}</span>`;
+        setIf('topics-more-btn', `<i class="fas fa-arrow-left"></i> ${translations[lang].topicsMoreBtn}`);
+    // بطاقات المواضيع
+        document.querySelectorAll('.topic-card').forEach((card, i) => {
+        const badge = card.querySelector('.topic-badge');
+        const h3 = card.querySelector('h3');
+        const p = card.querySelector('p');
+        if (translations[lang].topicCards[i]) {
+            badge.textContent = translations[lang].topicCards[i].badge;
+            h3.childNodes[1].nodeValue = " " + translations[lang].topicCards[i].title;
+            p.textContent = translations[lang].topicCards[i].desc;
+        }
+    });
+    // عن المنتدى (القائمة)
+        const aboutList = document.querySelectorAll('.about-forum-text ul li');
+    translations[lang].aboutForum.list.forEach((txt, i) => {
+        if (aboutList[i]) aboutList[i].innerHTML = `<i class="fas fa-check-circle"></i> ${txt}`;
+    });
+    // عن المنتدى (الإحصائيات)
+        const stats = document.querySelectorAll('.forum-stats p');
+    translations[lang].aboutForum.stats.forEach((txt, i) => {
+        if (stats[i]) stats[i].textContent = txt;
+    });
+    // عن المنتدى (الاقتباس)
+        const forumQuote = document.querySelector('.forum-quote span'); if (forumQuote) forumQuote.textContent = translations[lang].aboutForum.quote;
+    // قسم الألعاب
+        const gamesH2 = document.querySelector('.games-section h2'); if (gamesH2) gamesH2.innerHTML = `<i class="fas fa-gamepad"></i> ${translations[lang].games.title}`;
+        const gamesDesc = document.querySelector('.games-desc'); if (gamesDesc) gamesDesc.textContent = translations[lang].games.desc;
+        const gamesMore = document.querySelector('.games-more-btn'); if (gamesMore) gamesMore.innerHTML = `<i class="fas fa-arrow-left"></i> ${translations[lang].games.moreBtn}`;
+    // بطاقات الألعاب
+        document.querySelectorAll('.game-card').forEach((card, i) => {
+        card.querySelector('.game-badge').textContent = translations[lang].games.cards[i].badge;
+        card.querySelector('h3').innerHTML = `${card.querySelector('h3 i').outerHTML} ${translations[lang].games.cards[i].title}`;
+        card.querySelector('p').textContent = translations[lang].games.cards[i].desc;
+        card.querySelector('.game-btn').textContent = translations[lang].games.cards[i].btn;
+        card.querySelector('.game-plays').innerHTML = `<i class="fas fa-users"></i> ${card.querySelector('.game-plays').textContent.replace(/[^\d]/g, '')} ${translations[lang].games.plays[i]}`;
+    });
+    // تواصل معنا
+        setIf('contact-title', `<i class="fas fa-envelope"></i> ${translations[lang].contact.title}`);
+        setIf('contact-desc', translations[lang].contact.desc, false);
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            const txt = contactForm.querySelector('input[type="text"]'); if (txt) txt.placeholder = translations[lang].contact.name;
+            const email = contactForm.querySelector('input[type="email"]'); if (email) email.placeholder = translations[lang].contact.email;
+            const ta = contactForm.querySelector('textarea'); if (ta) ta.placeholder = translations[lang].contact.message;
+            const btn = contactForm.querySelector('button'); if (btn) btn.textContent = translations[lang].contact.send;
+        }
+        // تغيير الأيقونة حسب اللغة
+        if (langIcon) langIcon.className = lang === 'ar' ? 'lang-ar' : 'lang-en';
+        // اتجاه الصفحة
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    });
+}
+</script>
+
+<script>
+// footer video enhancements: playsinline and pause on visibility change
+;(function(){
+    const vid = document.getElementById('footerVideo');
+    if (!vid) return;
+    // ensure mobile inline playback
+    vid.playsInline = true; vid.setAttribute('playsinline', ''); vid.setAttribute('webkit-playsinline', '');
+
+    // if user interacts with the footer area, unmute and play (modern browsers require gesture)
+    const wrapper = document.querySelector('.footer-video-wrapper');
+    if (wrapper) {
+        wrapper.addEventListener('click', function(){
+            if (vid.paused) {
+                vid.muted = false; // allow sound after user intent
+                vid.play().catch(()=>{});
+            } else {
+                vid.pause();
+            }
+        });
+    }
+
+    // pause when tab hidden or page unload
+    document.addEventListener('visibilitychange', function(){
+        if (document.hidden) vid.pause();
+    });
+    window.addEventListener('pagehide', function(){ vid.pause(); });
+})();
+</script>
+</body>
+</html>
